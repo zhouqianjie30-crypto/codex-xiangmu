@@ -1,0 +1,10 @@
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\bin\x64\Debug\netstandard2.0\Fischless.WindowsInput.deps.json
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\bin\x64\Debug\netstandard2.0\Fischless.WindowsInput.dll
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\bin\x64\Debug\netstandard2.0\Fischless.WindowsInput.pdb
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.csproj.AssemblyReference.cache
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.AssemblyInfoInputs.cache
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.AssemblyInfo.cs
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.csproj.CoreCompileInputs.cache
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.dll
+C:\Users\jalen\Projects\RocoWorldHelper\Fischless.WindowsInput\obj\x64\Debug\netstandard2.0\Fischless.WindowsInput.pdb
